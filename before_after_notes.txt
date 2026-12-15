@@ -1,0 +1,42 @@
+
+DUPLICATE RECORD REMOVAL PROJECT
+
+Tool Used: Google Colab
+Language: Python
+Library: Pandas
+
+Dataset: Seaborn Tips Dataset
+
+Dataset Link:
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv
+
+Columns:
+1. total_bill
+2. tip
+3. sex
+4. smoker
+5. day
+6. time
+7. size
+
+Duplicate Identification:
+All columns were used to identify duplicate records.
+
+Before Cleaning:
+Rows: 244
+Duplicates: 1
+
+After Cleaning:
+Rows: 243
+Duplicates: 0
+
+Total Duplicates Removed:
+1
+
+Method Used:
+drop_duplicates(keep="first")
+
+Conclusion:
+Duplicate records were identified and removed
+successfully. The cleaned dataset contains no
+duplicate records.
